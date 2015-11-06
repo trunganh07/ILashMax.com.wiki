@@ -47,18 +47,18 @@ Home page:
 - Display pictures from Instagram
 - Display footer menus and an area for customers to sign up for news & updates.
 - Display a featured video.
- About Us page: Display text content.
- Eyelash Extensions: Display products for purchase.
- Primer, Adhesive & Adhesive Remover: Display products for purchase.
- Tweezers & Tools: Display products for purchase.
- Accessories: Display products for purchase.
+  About Us page: Display text content.
+  Eyelash Extensions: Display products for purchase.
+  Primer, Adhesive & Adhesive Remover: Display products for purchase.
+  Tweezers & Tools: Display products for purchase.
+  Accessories: Display products for purchase.
 o Integrate SSL (Secure Socket Layer) to ensure personal data safety (SSL Certificate can be purchased together with hosting by Ilash Max).
- Training Programs: Display training courses with details and online registration form. Customers can sign up for a specific training course from here.
- Online Registration Form: Display an online form for users to select a training course, Date, Location to request for a course that does not exist in the system.
- Videos: Display videos embedded from Youtube.
- Picture Gallery: Display pictures that you upload from the back end. You can choose to display.
- Contact Us: Display general contact form.
- Social Media icons: link to account Instagram, Facebook, Twitter.
+  Training Programs: Display training courses with details and online registration form. Customers can sign up for a specific training course from here.
+  Online Registration Form: Display an online form for users to select a training course, Date, Location to request for a course that does not exist in the system.
+  Videos: Display videos embedded from Youtube.
+  Picture Gallery: Display pictures that you upload from the back end. You can choose to display.
+  Contact Us: Display general contact form.
+  Social Media icons: link to account Instagram, Facebook, Twitter.
 
 
 
